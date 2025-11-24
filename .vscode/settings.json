@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "*.ejs": "html",
+        "iostream": "cpp",
+        "cmath": "cpp",
+        "complex": "cpp",
+        "13.C": "cpp"
+    }
+}
